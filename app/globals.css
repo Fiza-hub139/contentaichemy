@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-zinc-50 text-zinc-900 antialiased;
+}
+
+/* Rendered markdown (newsletter) */
+.md h1,
+.md h2,
+.md h3 {
+  @apply mb-2 mt-6 font-semibold tracking-tight text-zinc-900 first:mt-0;
+}
+.md h1 { @apply text-xl; }
+.md h2 { @apply text-lg; }
+.md h3 { @apply text-base; }
+.md p { @apply my-3 text-sm leading-7 text-zinc-700; }
+.md ul { @apply my-3 list-disc space-y-1 pl-5 text-sm leading-7 text-zinc-700; }
+.md ol { @apply my-3 list-decimal space-y-1 pl-5 text-sm leading-7 text-zinc-700; }
+.md strong { @apply font-semibold text-zinc-900; }
+.md a { @apply text-accent underline underline-offset-2; }
+.md blockquote { @apply my-3 border-l-2 border-zinc-200 pl-4 text-zinc-600; }
+.md code { @apply rounded bg-zinc-100 px-1 py-0.5 font-mono text-[12px]; }
