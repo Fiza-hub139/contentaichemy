@@ -52,7 +52,7 @@ export async function fetchTranscript(videoId: string): Promise<string> {
     if (/disabled/i.test(msg)) {
       throw new TranscriptError(
         "TRANSCRIPT_UNAVAILABLE",
-        "Captions are disabled for this video. Paste the text manually instead."
+        "Couldn't read captions for this video (captions may be off, or YouTube is blocking the server). Paste the text manually instead."
       );
     }
     if (/no longer available|unavailable|private/i.test(msg)) {
